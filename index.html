@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore apps and software projects. Find features, platforms and download links.">
+  <title>My Apps — Apps & Software</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark">A</span><span id="siteName">MY APPS</span></a>
+    <nav><a href="#apps">Apps</a><a href="#about">About</a><a class="github-link" id="githubLink" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> PROJECTS & APPLICATIONS</div>
+      <h1>Useful apps.<br><span>Made to solve problems.</span></h1>
+      <p class="hero-copy">Explore my applications and software projects in one place. Discover what each app does, check its platform, and find its download or project link.</p>
+      <a class="primary-button" href="#apps">Explore apps <span>↓</span></a>
+      <div class="hero-foot"><span>APPLICATION DIRECTORY</span><span id="appCount">0 PROJECTS</span></div>
+    </section>
+
+    <section class="apps-section" id="apps">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION</div><h2>Apps & projects</h2></div>
+        <p>Browse the collection and open the project you're looking for.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search apps..." aria-label="Search apps"></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="All">All</button>
+          <button class="filter" data-filter="Android">Android</button>
+          <button class="filter" data-filter="Windows">Windows</button>
+          <button class="filter" data-filter="Web">Web</button>
+          <button class="filter" data-filter="Games">Games</button>
+        </div>
+      </div>
+      <div class="app-grid" id="appGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No apps found. Try another search or category.</div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-label">ABOUT THIS PAGE</div>
+      <div><h2>One home for<br>every project.</h2><p>This website is a central directory for my apps, tools and games. New projects can be added over time, with their descriptions, platforms and download links kept together here.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="./"><span class="brand-mark">A</span><span id="footerName">MY APPS</span></a><span>Built with care · Hosted on GitHub Pages</span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></footer>
+  <script src="apps.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
